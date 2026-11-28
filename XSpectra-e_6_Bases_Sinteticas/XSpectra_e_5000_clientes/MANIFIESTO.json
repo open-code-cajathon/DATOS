@@ -1,0 +1,120 @@
+{
+  "naturaleza": "100% sintética",
+  "fecha_corte": "2026-11-20",
+  "fin_resultados": "2026-12-20",
+  "semilla": 20261120,
+  "tablas": [
+    {
+      "archivo": "clientes.csv",
+      "filas": 5000,
+      "columnas": [
+        "cliente_id",
+        "negocio_sintetico",
+        "sector",
+        "zona_sintetica",
+        "antiguedad_negocio_meses"
+      ]
+    },
+    {
+      "archivo": "creditos.csv",
+      "filas": 5000,
+      "columnas": [
+        "credito_id",
+        "cliente_id",
+        "producto",
+        "monto_original_soles",
+        "cuota_mensual_soles",
+        "plazo_original_meses",
+        "linea_capital_trabajo_soles",
+        "proximo_vencimiento",
+        "dias_mora_al_corte",
+        "fecha_corte"
+      ]
+    },
+    {
+      "archivo": "historial_pagos.csv",
+      "filas": 30000,
+      "columnas": [
+        "cuota_id",
+        "credito_id",
+        "cliente_id",
+        "fecha_vencimiento",
+        "fecha_pago",
+        "monto_exigible_soles",
+        "monto_pagado_soles",
+        "dias_atraso_observado"
+      ]
+    },
+    {
+      "archivo": "series_semanales.csv",
+      "filas": 60000,
+      "columnas": [
+        "cliente_id",
+        "credito_id",
+        "inicio_semana",
+        "fin_semana",
+        "saldo_inicial_soles",
+        "depositos_7d_soles",
+        "egresos_7d_soles",
+        "saldo_final_soles",
+        "saldo_promedio_7d_soles",
+        "uso_linea_credito",
+        "ventas_estimadas_7d_soles",
+        "numero_transacciones",
+        "proporcion_ventas_digitales"
+      ]
+    },
+    {
+      "archivo": "variables_derivadas.csv",
+      "filas": 5000,
+      "columnas": [
+        "cliente_id",
+        "credito_id",
+        "fecha_corte",
+        "saldo_promedio_7d_soles",
+        "variacion_depositos_7d",
+        "variacion_depositos_4s",
+        "variacion_saldo_4s",
+        "pendiente_saldo_4s",
+        "uso_linea_credito",
+        "variacion_uso_linea_4s",
+        "cobertura_proxima_cuota",
+        "flujo_neto_7d_soles",
+        "cuotas_atrasadas_historicas",
+        "max_dias_atraso_historico",
+        "dias_hasta_vencimiento",
+        "dias_mora_actual",
+        "numero_senales",
+        "alerta_preventiva_regla"
+      ]
+    },
+    {
+      "archivo": "SOLO_EVALUACION_resultados_30d.csv",
+      "filas": 5000,
+      "columnas": [
+        "cliente_id",
+        "credito_id",
+        "fecha_corte",
+        "fin_horizonte",
+        "fecha_vencimiento",
+        "fecha_pago_observada_30d",
+        "monto_pagado_30d_soles",
+        "dias_mora_al_dia30",
+        "alcanzo_mora_7dias_en_30d",
+        "fecha_alcanza_mora_7dias"
+      ]
+    }
+  ],
+  "clientes": 5000,
+  "series_semanales": 60000,
+  "historial_pagos": 30000,
+  "alertas_regla": 1474,
+  "mora7_en30": 749,
+  "controles": {
+    "claves_unicas": true,
+    "referencias_validas": true,
+    "saldos_conciliados": true,
+    "variables_solo_hasta_fecha_corte": true,
+    "resultados_futuros_separados": true
+  }
+}

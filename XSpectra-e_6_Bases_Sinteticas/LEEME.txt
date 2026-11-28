@@ -1,0 +1,18 @@
+XSpectra-e | Seis bases sintéticas
+
+Cada carpeta contiene una muestra sin reemplazo de la base original de 5.000 clientes.
+La selección se estratificó por sector y por evento de mora, con la semilla indicada en
+Resumen_Bases.csv. Los clientes pueden repetirse entre carpetas. Úsalas como escenarios
+separados. Si las importas juntas, añade la base de origen como parte de la clave.
+
+Corte: 20/11/2026. Cada cliente tiene un crédito, seis pagos históricos y doce observaciones
+semanales. Los identificadores, importes en soles, fechas y columnas del ZIP fuente se preservan.
+Los CSV están en UTF-8 con BOM y se pueden importar a Python, Excel o Power BI.
+
+Relaciones: cliente_id conecta la dimensión de clientes con las demás tablas.
+Para validar cruces de perfiles, señales y resultados usa cliente_id, credito_id y fecha_corte.
+SOLO_EVALUACION_resultados_30d.csv indica si la próxima cuota alcanzó 7 días de mora dentro de
+30 días. Úsalo como etiqueta de entrenamiento o para evaluar. Exclúyelo de los predictores.
+
+Las métricas y los rankings del ZIP original corresponden a su propia partición.
+Para comparar rendimiento por base, vuelve a estimar los puntajes y los KPIs a igual cupo.

@@ -1,0 +1,17 @@
+﻿metodo,dimension,grupo,clientes,eventos,alertas,verdaderos_positivos,falsos_positivos,falsos_negativos,verdaderos_negativos,precision,sensibilidad,tasa_falsos_positivos
+Regla,total,todos,1500,225,425,157,268,68,1007,0.369412,0.697778,0.210196
+Regla,sector,Agropecuario,391,56,103,36,67,20,268,0.349515,0.642857,0.200000
+Regla,sector,Comercio,399,52,114,36,78,16,269,0.315789,0.692308,0.224784
+Regla,sector,Producción,359,55,108,39,69,16,235,0.361111,0.709091,0.226974
+Regla,sector,Servicios,351,62,100,46,54,16,235,0.460000,0.741935,0.186851
+Regla,zona_sintetica,Zona A,501,64,133,43,90,21,347,0.323308,0.671875,0.205950
+Regla,zona_sintetica,Zona B,501,85,145,56,89,29,327,0.386207,0.658824,0.213942
+Regla,zona_sintetica,Zona C,498,76,147,58,89,18,333,0.394558,0.763158,0.210900
+Logistica,total,todos,1500,225,425,157,268,68,1007,0.369412,0.697778,0.210196
+Logistica,sector,Agropecuario,391,56,102,36,66,20,269,0.352941,0.642857,0.197015
+Logistica,sector,Comercio,399,52,115,35,80,17,267,0.304348,0.673077,0.230548
+Logistica,sector,Producción,359,55,107,39,68,16,236,0.364486,0.709091,0.223684
+Logistica,sector,Servicios,351,62,101,47,54,15,235,0.465347,0.758065,0.186851
+Logistica,zona_sintetica,Zona A,501,64,129,42,87,22,350,0.325581,0.656250,0.199085
+Logistica,zona_sintetica,Zona B,501,85,148,56,92,29,324,0.378378,0.658824,0.221154
+Logistica,zona_sintetica,Zona C,498,76,148,59,89,17,333,0.398649,0.776316,0.210900

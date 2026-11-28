@@ -1,0 +1,10 @@
+﻿campo,descripcion,unidad
+cliente_id,Identificador ficticio del cliente,texto
+credito_id,Identificador ficticio del crédito,texto
+fecha_corte,Fecha máxima de observación,fecha ISO
+variacion_depositos_4s_vs_mediana_8s,Media de las últimas 4 semanas / mediana de las 8 anteriores - 1. Vacío si la base es cero.,ratio
+semanas_depositos_bajo_80pct,Semanas de las últimas 4 por debajo del 80% de la mediana de las 8 anteriores. Vacío si la base es cero.,0 a 4
+variacion_ventas_4s_vs_mediana_8s,Media de las últimas 4 semanas / mediana de las 8 anteriores - 1. Vacío si la base es cero.,ratio
+semanas_ventas_bajo_80pct,Semanas de las últimas 4 por debajo del 80% de la mediana de las 8 anteriores. Vacío si la base es cero.,0 a 4
+variacion_transacciones_4s_vs_mediana_8s,Media de las últimas 4 semanas / mediana de las 8 anteriores - 1. Vacío si la base es cero.,ratio
+semanas_transacciones_bajo_80pct,Semanas de las últimas 4 por debajo del 80% de la mediana de las 8 anteriores. Vacío si la base es cero.,0 a 4
